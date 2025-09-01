@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+__pycache__/
+
+# Environment variable files
+.env
+
+# Django migration files (optional, agar git me nahi rakhna hai)
+*/migrations/*.py
+*/migrations/*.pyc
+
+# VS Code specific files
+.vscode/
+
+# Python bytecode files
+*.pyc
